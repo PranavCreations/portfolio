@@ -1,32 +1,65 @@
-# React + TypeScript + Vite
+# Quantum Portfolio - 1 Billion Model UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A high-performance, professional quantum physics research website built with a "1 Billion Company Model" UI. This project features liquid glass effects, complex animations, and a sophisticated quantum-themed aesthetic.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Quantum Hero Section**: Dynamic particle system and glassmorphism stats.
+- **Liquid Glass UI**: Advanced CSS/Tailwind backdrop-blur effects and linear gradients.
+- **Interactive Background**: Custom canvas-based quantum particle system that responds to mouse movement.
+- **Research & Publications**: Professionally designed sections with Framer Motion animations and filtering capabilities.
+- **Professional Animations**: Seamless transitions and entrance animations using Framer Motion.
+- **Responsive Design**: Fully optimized for mobile, tablet, and desktop views.
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Framework**: React 18
+- **Build Tool**: Vite
+- **Styling**: Tailwind CSS (v3)
+- **Animations**: Framer Motion
+- **Icons**: Lucide React
+- **Language**: TypeScript
 
-## Expanding the Oxlint configuration
+## 🏁 Getting Started
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+### Prerequisites
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+- Node.js (Latest LTS recommended)
+- npm or yarn
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/PranavCreations/portfolio.git
+   cd portfolio/quantum-portfolio
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+4. Build for production:
+   ```bash
+   npm run build
+   ```
+
+## 📂 Project Structure
+
+- `src/components/`: Modular UI components (Hero, Research, Publications, etc.)
+- `src/index.css`: Global styles and glassmorphism utility classes.
+- `tailwind.config.js`: Custom quantum theme configuration.
+- `src/components/QuantumBackground.tsx`: Interactive canvas particle system.
+
+## 📄 License
+
+This project is created for professional research portfolio demonstration.
+
+---
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
