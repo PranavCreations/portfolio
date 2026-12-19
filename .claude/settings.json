@@ -1,0 +1,4 @@
+{
+  "fastMode": true,
+  "permissions": { "allow": ["npm run *", "pytest", "cargo test", "go test", "git *"] }
+}
